@@ -17,7 +17,7 @@ const heading = React.createElement('div',{id:'parent'},
     React.createElement('div',{id:'child-2', key: 'child2'}, [
         React.createElement('h1', {key: 'h1-2'}, "hello world from react1"),
         React.createElement('h2', {key: 'h2-2'}, "hello world from react2")]
-    ).
+    )
 ]);
 
 console.log(heading);
