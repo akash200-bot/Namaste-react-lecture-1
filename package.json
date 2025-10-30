@@ -1,0 +1,22 @@
+{
+  "name": "lecture-1-inception",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "akash",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}

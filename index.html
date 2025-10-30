@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>react first program</title>
+    <style>
+
+      
+        /* h1{
+            color: red;
+            width: max-content;
+            position: relative;
+            cursor: pointer;
+            border: 4px solid RED;
+            padding: 5px 10px;
+            box-sizing: border-box;
+            transition: 500ms;
+            border-top-left-radius: 30px ;
+            border-top-right-radius: 30px ;
+        } */
+        /* h1::after{
+            content: '';
+            width: 100%;
+            height: 0%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            z-index: -1;
+            transition: 500ms;
+            background: #ed8b8b;
+            border-bottom: 5px solid red;
+            border-top-left-radius: 30px ;
+            border-top-right-radius: 30px ;
+        }
+        h1:hover{
+            color: rgb(93, 7, 7);
+            
+        }
+        h1:hover::after{
+            height: 100%;
+        } */
+    </style>
+  </head>
+  <body>
+    <!-- <h1>Hello react</h1> -->
+    <div id="root"></div>
+    <!-- <script>
+        const heading = document.createElement('h1');
+        heading.innerHTML = 'hello react with javascript';
+
+        const root = document.getElementById('root');
+        root.appendChild(heading)
+     </script> -->
+
+    <script type="module" src="App.js"></script>
+    
+     <!-- 
+    //crossorigin ==> The crossorigin attribute in HTML defines how a web element should handle cross-origin requests for its resources. It plays a crucial role in enabling Cross-Origin Resource Sharing (CORS), ensuring that fetched resources like images, scripts, or fonts comply with specified security and access policies.
+    
+    //Example - its used to load the resource from different origin like here react and react-dom is loaded from unpkg.com which is different from our localhost server so to handle such type of request we use crossorigin attribute -->
+  </body>
+</html>
+
+/*parcel*/
+    -dev build
+    -local server
+    -HMR hot module replacement
+    -compressing
+    -code splitting
+    -caching faster builds
